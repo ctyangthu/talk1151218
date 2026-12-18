@@ -1,0 +1,6 @@
+{
+  "name": "楊朝棟教授｜生成式 AI 賦能：資料分析與互動式網站建置導覽系統",
+  "description": "響應式互動網站，整合楊朝棟終身特聘教授兼教務長簡報內容、統計分析、四大 AI 網站建置方法、五步執行流程與可追蹤工作項目清單。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
